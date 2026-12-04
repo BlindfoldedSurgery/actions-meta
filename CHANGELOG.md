@@ -1,3 +1,9 @@
+## v2.18.0 (2026-12-04)
+
+### Feat
+
+- **deps**: update reviewdog/action-actionlint action to v1.85.0
+
 ## v2.17.0 (2026-11-18)
 
 ### Feat
