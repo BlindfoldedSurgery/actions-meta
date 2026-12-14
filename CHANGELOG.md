@@ -1,3 +1,9 @@
+## v3.0.1 (2026-12-14)
+
+### Fix
+
+- **deps**: update jdx/jactionlint action to v2.7.2
+
 ## v3.0.0 (2026-12-06)
 
 
