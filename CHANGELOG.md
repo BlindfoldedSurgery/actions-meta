@@ -1,3 +1,9 @@
+## v3.1.0 (2026-12-18)
+
+### Feat
+
+- switch from jactionlint to arbitre
+
 ## v3.0.1 (2026-12-14)
 
 ### Fix
