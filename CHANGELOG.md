@@ -1,3 +1,9 @@
+## v3.2.0 (2026-12-19)
+
+### Feat
+
+- **deps**: update jdx/arbitre action to v3.1.0
+
 ## v3.1.0 (2026-12-18)
 
 ### Feat
