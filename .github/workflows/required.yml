@@ -10,7 +10,7 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v7.0.1
-      - uses: jdx/arbitre@v3.0.0
+      - uses: jdx/arbitre@v3.1.0
 
   validate-renovate-config:
     uses: BlindfoldedSurgery/renovate-config/.github/workflows/validate.yml@main
